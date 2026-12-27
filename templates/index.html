@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Suganthi Hospital AI Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <img src="{{ url_for('static', filename='hospital.png') }}" class="logo">
+
+        <div class="header-text">
+
+            <h1>Suganthi Hospital</h1>
+
+            <p>AI Medical Assistant</p>
+
+            <div class="status">
+
+                <span class="dot"></span>
+
+                Online
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Chat -->
+
+    <div id="chat-box">
+
+        <div class="bot-message">
+
+            <h2>👋 Welcome!</h2>
+
+            <br>
+
+            I am <b>Suganthi Hospital AI Assistant</b>.
+
+            <br><br>
+
+            I can answer questions about:
+
+            <br><br>
+
+            ✔ Doctors
+
+            <br>
+
+            ✔ Departments
+
+            <br>
+
+            ✔ Consultation Fees
+
+            <br>
+
+            ✔ Insurance
+
+            <br>
+
+            ✔ Facilities
+
+            <br>
+
+            ✔ Timings
+
+            <br>
+
+            ✔ FAQs
+
+            <br><br>
+
+            <b>Try asking:</b>
+
+            <br>
+
+            • Show all doctors
+
+            <br>
+
+            • Cardiology doctors
+
+            <br>
+
+            • Consultation fees
+
+            <br>
+
+            • Insurance accepted
+
+        </div>
+
+    </div>
+
+    <!-- Quick Buttons -->
+
+    <div class="suggestions">
+
+        <button onclick="sendSuggestion('Show all doctors')">
+
+            👨‍⚕ Doctors
+
+        </button>
+
+        <button onclick="sendSuggestion('Consultation fees')">
+
+            💰 Fees
+
+        </button>
+
+        <button onclick="sendSuggestion('Departments')">
+
+            🏥 Departments
+
+        </button>
+
+        <button onclick="sendSuggestion('Insurance accepted')">
+
+            🛡 Insurance
+
+        </button>
+
+        <button onclick="sendSuggestion('Emergency services')">
+
+            🚑 Emergency
+
+        </button>
+
+        <button onclick="sendSuggestion('Hospital timings')">
+
+            ⏰ Timings
+
+        </button>
+
+        <button onclick="sendSuggestion('Facilities')">
+
+            🏢 Facilities
+
+        </button>
+
+        <button onclick="clearChat()">
+
+            🗑 Clear
+
+        </button>
+
+    </div>
+
+    <!-- Input -->
+
+    <div class="input-area">
+
+        <input
+
+            id="user-input"
+
+            placeholder="Ask anything about Suganthi Hospital..."
+
+            autocomplete="off">
+
+        <button onclick="sendMessage()">
+
+            ➤ Send
+
+        </button>
+
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
